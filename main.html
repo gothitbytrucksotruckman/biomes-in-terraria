@@ -2,83 +2,107 @@
 <html>
     <head>
         <title>Terraria Biomes</title>
+        <link rel="stylesheet" href="main.css">
+        <style>
+            ol { padding-left: 1.5rem; }
+            ol li::marker { color: var(--accent, currentColor); }
+        </style>
     </head>
-    <link rel="stylesheet" href="style.css">
     <body>
-        <h1>Terraria Biomes</h1>
-        <img src="images/Terraria.jpe" alt="Terraria" height="100%">
+        <h1 style="font-variant: small-caps;">Terraria Biomes</h1>
+        <a class="hero" href="https://terraria.wiki.gg/wiki/Terraria_Wiki" title="Visit the Terraria Wiki">
+            <img src="images/Terraria.jpe" alt="Terraria">
+        </a>
         <p>Terraria is a land of adventure! A land of mystery! A land that's yours to shape, defend, and enjoy. Your options in Terraria are limitless. Are you an action gamer with an itchy trigger finger? A master builder? A collector? An explorer? There's something for everyone.</p>
-        
+
         <p>Start by building basic shelter, then dig for ore and other resources. Discover and craft over 500 weapons of magic, ranged, melee and summon varieties, as well as armor, and use them to battle hundreds of different enemies. Soon you'll be going head-to-head with any of a dozen enormous bosses. Go fishing, ride a mount, find Floating Islands, build houses for helpful NPCs, and much, much more</p>
 
         <h2>Biomes</h2>
         <hr>
 
-<table class="biome-table">
-        <!-- Baris 1 -->
-        <tr>
-            <td>
-                <a href="Forest.html" class="forest">
-                    <img src="https://via.placeholder.com/200x140?text=Forest+Biome" alt="Forest Biome">
-                    <span>Forest Biome</span>
-                </a>
-            </td>
-            <td>
-                <a href="underground.html" class="biome-card">
-                    <img src="https://via.placeholder.com/200x140?text=Underground" alt="Underground">
-                    <span>Underground</span>
-                </a>
-            </td>
-        </tr>
+        <form id="biome-form" class="biome-form">
+            <input type="search" id="biome-search" class="biome-search" placeholder="Search biomes..." aria-label="Search biomes">
+            <button type="submit" class="biome-search-btn">Search</button>
+        </form>
 
-        <!-- Baris 2 -->
-        <tr>
-            <td>
-                <a href="desert.html" class="biome-card">
-                    <img src="https://via.placeholder.com/200x140?text=Desert+Biome" alt="Desert Biome">
-                    <span>Desert Biome</span>
-                </a>
-            </td>
-            <td>
-                <a href="graveyard.html" class="biome-card">
-                    <img src="https://via.placeholder.com/200x140?text=Graveyard" alt="Graveyard">
-                    <span>Graveyard</span>
-                </a>
-            </td>
-        </tr>
+        <table class="biome-table">
+            <tr>
+                <td>
+                    <a href="Forest biome.html" class="biome-card">
+                        <img src="images/mini forest.jpe" alt="Forest Biome">
+                        <span>Forest Biome</span>
+                    </a>
+                </td>
+                <td>
+                    <a href="Underground biome.html" class="biome-card">
+                        <img src="images/Underground.webp" alt="Underground">
+                        <span>Underground</span>
+                    </a>
+                </td>
+            </tr>
 
-        <!-- Baris 3 -->
-        <tr>
-            <td>
-                <a href="hallow.html" class="biome-card">
-                    <img src="https://via.placeholder.com/200x140?text=Hallow" alt="Hallow">
-                    <span>Hallow</span>
-                </a>
-            </td>
-            <td>
-                <a href="snow.html" class="biome-card">
-                    <img src="https://via.placeholder.com/200x140?text=Snow" alt="Snow">
-                    <span>Snow</span>
-                </a>
-            </td>
-        </tr>
+            <tr>
+                <td>
+                    <a href="Desert biome.html" class="biome-card">
+                        <img src="images/Desert.webp" alt="Desert Biome">
+                        <span>Desert Biome</span>
+                    </a>
+                </td>
+                <td>
+                    <a href="Corruption biome.html" class="biome-card">
+                        <img src="images/The_Corruption.png" alt="Corruption Biome">
+                        <span>Corruption Biome</span>
+                    </a>
+                </td>
+            </tr>
 
-        <!-- Baris 4 -->
-        <tr>
-            <td>
-                <a href="ocean.html" class="biome-card">
-                    <img src="https://via.placeholder.com/200x140?text=Ocean+Biome" alt="Ocean Biome">
-                    <span>Ocean Biome</span>
-                </a>
-            </td>
-            <td>
-                <a href="jungle.html" class="biome-card">
-                    <img src="https://via.placeholder.com/200x140?text=Jungle" alt="Jungle">
-                    <span>Jungle</span>
-                </a>
-            </td>
-        </tr>
-    </table>
+            <tr>
+                <td>
+                    <a href="Hallow biome.html" class="biome-card">
+                        <img src="images/The_Hallow.png" alt="Hallow">
+                        <span>Hallow</span>
+                    </a>
+                </td>
+                <td>
+                    <a href="Ocean biome.html" class="biome-card">
+                        <img src="images/Ocean.png" alt="Ocean Biome">
+                        <span>Ocean Biome</span>
+                    </a>
+                </td>
+            </tr>
 
+            <tr>
+                <td>
+                    <a href="snow.html" class="biome-card">
+                        <img src="images/Snow_Biome.webp" alt="Snow">
+                        <span>Snow</span>
+                    </a>
+                </td>
+                <td>
+                    <a href="Jungle Biome.html" class="biome-card">
+                        <img src="images/Jungle.png" alt="Jungle Biome">
+                        <span>Jungle Biome</span>
+                    </a>
+                </td>
+            </tr>
+        </table>
+
+        <p>Why we created this web:</p>
+        <ol>
+            <li>So you know more about Terraria!</li>
+            <li>You will love Terraria.</li>
+            <li>Assignment project...</li>
+        </ol>
+
+        <script>
+            document.getElementById('biome-form').addEventListener('submit', function (event) {
+                event.preventDefault();
+                var query = document.getElementById('biome-search').value.trim().toLowerCase();
+                var cards = document.querySelectorAll('.biome-card');
+                for (var i = 0; i < cards.length; i++) {
+                    cards[i].parentElement.hidden = cards[i].textContent.toLowerCase().indexOf(query) === -1;
+                }
+            });
+        </script>
     </body>
 </html>
