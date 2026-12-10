@@ -123,6 +123,10 @@ $(function () {
             if ($ruled.length) validateField($ruled);
         });
 
+    // MOUSEDOWN: keep focus in the field while the button is pressed, otherwise the blur check
+    // shows an error, the button moves down, and the click is lost
+    $('.wiki-form [type=submit]').on('mousedown', function (e) { e.preventDefault(); });
+
     // KEYPRESS: block characters that can never be valid in this field (e.g. spaces in a username)
     $('[data-allow]').on('keypress', function (e) {
         if (e.which < 32 || e.ctrlKey || e.metaKey) return; // let Enter, Backspace and shortcuts through
