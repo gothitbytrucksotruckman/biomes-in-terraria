@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Login - Terraria Biomes</title>
+        <link rel="stylesheet" href="main.css">
+    </head>
+    <body>
+        <nav class="site-nav">
+            <a href="main.html">Biomes</a>
+            <a href="shop.html">Shop</a>
+            <a href="form.html">Contact</a>
+            <span id="user-status"></span>
+        </nav>
+
+        <h1 style="font-variant: small-caps;">Login</h1>
+
+        <form id="login-form" class="wiki-form" novalidate>
+            <div class="field">
+                <label for="login-id">Username or email</label>
+                <input type="text" id="login-id" name="id" data-rule="required" autocomplete="username">
+                <small class="hint">Either the username or the email you registered with.</small>
+                <span class="error" aria-live="polite"></span>
+            </div>
+
+            <div class="field">
+                <label for="login-password">Password</label>
+                <div class="pw-wrap">
+                    <input type="password" id="login-password" name="password" data-rule="required" autocomplete="current-password">
+                    <button type="button" class="toggle-pw" aria-pressed="false">Show</button>
+                </div>
+                <small class="caps" hidden>Caps Lock is on.</small>
+                <span class="error" aria-live="polite"></span>
+            </div>
+
+            <div class="field">
+                <label class="inline"><input type="checkbox" id="login-remember" name="remember"> Remember me on this device</label>
+            </div>
+
+            <button type="submit" class="biome-search-btn">Log in</button>
+            <p class="form-result" role="status"></p>
+            <p class="form-links"><a href="forgot.html">Forgot password?</a> &middot; No account yet? <a href="register.html">Register</a></p>
+        </form>
+
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+        <script src="script.js"></script>
+    </body>
+</html>

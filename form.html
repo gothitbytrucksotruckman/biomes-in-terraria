@@ -1,76 +1,106 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
     <head>
-        <title>Terraria Biomes - Feedback</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contact Us - Terraria Biomes</title>
         <link rel="stylesheet" href="main.css">
     </head>
     <body>
-        <h1>Feedback</h1>
-        <p>Tell us what you think about this Terraria biomes page.</p>
+        <nav class="site-nav">
+            <a href="main.html">Biomes</a>
+            <a href="shop.html">Shop</a>
+            <a href="form.html">Contact</a>
+            <span id="user-status"></span>
+        </nav>
 
-        <form action="#" method="post">
-            <p>
-                <label for="name">Name</label><br>
-                <input type="text" id="name" name="name" placeholder="Your name" required><br>
-                <small>Feedback: we use this only to address you in our reply.</small>
-            </p>
+        <h1 style="font-variant: small-caps;">Contact Us</h1>
+        <p style="text-align: center;">Tell us what you think about this Terraria biomes page, or report something we got wrong.</p>
 
-            <p>
-                <label for="password">Password</label><br>
-                <input type="password" id="password" name="password" placeholder="At least 8 characters" minlength="8" required><br>
-                <small>Feedback: needed to verify your account, never shared.</small>
-            </p>
+        <form id="contact-form" class="wiki-form" novalidate>
+            <div class="field">
+                <label for="contact-name">Name</label>
+                <input type="text" id="contact-name" name="name" data-rule="name" autocomplete="name">
+                <small class="hint">We use this only to address you in our reply.</small>
+                <span class="error" aria-live="polite"></span>
+            </div>
 
-            <p>
-                <label for="message">Feedback</label><br>
-                <textarea id="message" name="message" placeholder="What did you like or dislike?" required></textarea><br>
-                <small>Feedback: be specific, it helps us improve the page.</small>
-            </p>
+            <div class="field">
+                <label for="contact-email">Email</label>
+                <input type="email" id="contact-email" name="email" data-rule="email" autocomplete="email">
+                <small class="hint">Where we send our reply. Never shared.</small>
+                <span class="error" aria-live="polite"></span>
+            </div>
 
-            <p>
-                <label>How did you find us?</label><br>
-                <input type="radio" id="source-search" name="source" value="search" required>
-                <label for="source-search">Search engine</label><br>
-                <input type="radio" id="source-friend" name="source" value="friend">
-                <label for="source-friend">Friend</label><br>
-                <input type="radio" id="source-social" name="source" value="social">
-                <label for="source-social">Social media</label><br>
-                <small>Feedback: pick the one that fits best.</small>
-            </p>
+            <div class="field">
+                <label for="topic">Topic</label>
+                <select id="topic" name="topic" data-rule="required">
+                    <option value="" selected disabled>Choose a topic</option>
+                    <option value="feedback">General feedback</option>
+                    <option value="report">Report wrong information</option>
+                    <option value="suggest">Suggest a new biome page</option>
+                </select>
+                <span class="error" aria-live="polite"></span>
+            </div>
 
-            <p>
-                <label>Which biomes have you explored?</label><br>
-                <input type="checkbox" id="biome-forest" name="biomes" value="forest" checked>
-                <label for="biome-forest">Forest</label><br>
-                <input type="checkbox" id="biome-desert" name="biomes" value="desert">
-                <label for="biome-desert">Desert</label><br>
-                <input type="checkbox" id="biome-jungle" name="biomes" value="jungle">
-                <label for="biome-jungle">Jungle</label><br>
-                <input type="checkbox" id="biome-ocean" name="biomes" value="ocean">
-                <label for="biome-ocean">Ocean</label><br>
-                <input type="checkbox" id="biome-hallow" name="biomes" value="hallow">
-                <label for="biome-hallow">Hallow</label><br>
-                <small>Feedback: select all that apply.</small>
-            </p>
+            <div class="field" id="page-field" hidden>
+                <label for="wrong-page">Which page is wrong?</label>
+                <select id="wrong-page" name="page" data-rule="required">
+                    <option value="" selected disabled>Choose a page</option>
+                    <option>Forest Biome</option>
+                    <option>Underground</option>
+                    <option>Desert Biome</option>
+                    <option>Corruption Biome</option>
+                    <option>Hallow</option>
+                    <option>Ocean Biome</option>
+                    <option>Jungle Biome</option>
+                </select>
+                <span class="error" aria-live="polite"></span>
+            </div>
 
-            <p>
-                <label for="rating">Overall rating</label><br>
-                <select id="rating" name="rating" required>
-                    <option value="" disabled selected>Choose a rating</option>
+            <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" maxlength="500" data-rule="message"></textarea>
+                <small id="message-count" class="counter">0 / 500</small>
+                <small class="hint">Be specific, it helps us improve the page. At least 20 characters.</small>
+                <span class="error" aria-live="polite"></span>
+            </div>
+
+            <fieldset class="field">
+                <legend>How did you find us?</legend>
+                <label class="inline"><input type="radio" name="source" value="search" data-rule="choice"> Search engine</label>
+                <label class="inline"><input type="radio" name="source" value="friend"> Friend</label>
+                <label class="inline"><input type="radio" name="source" value="social"> Social media</label>
+                <span class="error" aria-live="polite"></span>
+            </fieldset>
+
+            <fieldset class="field">
+                <legend>Which biomes have you explored? <small>(optional)</small></legend>
+                <label class="inline"><input type="checkbox" name="biomes" value="forest" checked> Forest</label>
+                <label class="inline"><input type="checkbox" name="biomes" value="desert"> Desert</label>
+                <label class="inline"><input type="checkbox" name="biomes" value="jungle"> Jungle</label>
+                <label class="inline"><input type="checkbox" name="biomes" value="ocean"> Ocean</label>
+                <label class="inline"><input type="checkbox" name="biomes" value="hallow"> Hallow</label>
+            </fieldset>
+
+            <div class="field">
+                <label for="rating">Overall rating</label>
+                <select id="rating" name="rating" data-rule="required">
+                    <option value="" selected disabled>Choose a rating</option>
                     <option value="5">5 - Excellent</option>
                     <option value="4">4 - Good</option>
                     <option value="3">3 - Okay</option>
                     <option value="2">2 - Bad</option>
                     <option value="1">1 - Terrible</option>
-                </select><br>
-                <small>Feedback: your overall impression of the site.</small>
-            </p>
+                </select>
+                <span class="error" aria-live="polite"></span>
+            </div>
 
-            <p>
-                <button type="submit">Submit feedback</button>
-            </p>
+            <button type="submit" class="biome-search-btn">Send message</button>
+            <p class="form-result" role="status"></p>
         </form>
 
-        <p><a href="main.html">Back to main page</a></p>
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+        <script src="script.js"></script>
     </body>
 </html>

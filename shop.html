@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Merchant Shop - Terraria Biomes</title>
+        <link rel="stylesheet" href="main.css">
+    </head>
+    <body>
+        <nav class="site-nav">
+            <a href="main.html">Biomes</a>
+            <a href="shop.html">Shop</a>
+            <a href="form.html">Contact</a>
+            <span id="user-status"></span>
+        </nav>
+
+        <h1 style="font-variant: small-caps;">Merchant Shop</h1>
+
+        <form id="shop-form" class="wiki-form" novalidate>
+            <p class="wallet-line">Your wallet: <strong id="wallet"></strong>
+                <button type="button" id="refill" class="link-btn">Refill to 5 gold</button></p>
+
+            <div class="field">
+                <label for="item">Item</label>
+                <select id="item" name="item" data-rule="required">
+                    <option value="" selected disabled>Choose an item</option>
+                    <option value="torch" data-name="Torch" data-price="50">Torch</option>
+                    <option value="rope" data-name="Rope" data-price="10">Rope</option>
+                    <option value="arrow" data-name="Wooden Arrow" data-price="5">Wooden Arrow</option>
+                    <option value="glowstick" data-name="Glowstick" data-price="10">Glowstick</option>
+                    <option value="bugnet" data-name="Bug Net" data-price="2500">Bug Net</option>
+                    <option value="piggy" data-name="Piggy Bank" data-price="10000">Piggy Bank</option>
+                    <option value="helmet" data-name="Mining Helmet" data-price="40000">Mining Helmet</option>
+                </select>
+                <small class="hint">Price per item: <span id="unit-price"></span></small>
+                <span class="error" aria-live="polite"></span>
+            </div>
+
+            <div class="field">
+                <label for="quantity">Amount</label>
+                <div class="qty-wrap">
+                    <button type="button" class="qty-btn" data-step="-1" aria-label="One less">&minus;</button>
+                    <input type="number" id="quantity" name="quantity" value="1" min="1" max="99" data-rule="quantity" data-allow="[0-9]">
+                    <button type="button" class="qty-btn" data-step="1" aria-label="One more">+</button>
+                </div>
+                <small class="hint">From 1 to 99 per order.</small>
+                <span class="error" aria-live="polite"></span>
+            </div>
+
+            <fieldset class="field">
+                <legend>Deliver to</legend>
+                <label class="inline"><input type="radio" name="delivery" value="Forest" data-rule="choice"> Forest</label>
+                <label class="inline"><input type="radio" name="delivery" value="Underground"> Underground</label>
+                <label class="inline"><input type="radio" name="delivery" value="Jungle"> Jungle</label>
+                <label class="inline"><input type="radio" name="delivery" value="Ocean"> Ocean</label>
+                <span class="error" aria-live="polite"></span>
+            </fieldset>
+
+            <div class="field">
+                <label for="buyer">Buyer name</label>
+                <input type="text" id="buyer" name="buyer" data-rule="name" autocomplete="name">
+                <small class="hint">Filled in for you when you are logged in.</small>
+                <span class="error" aria-live="polite"></span>
+            </div>
+
+            <div class="field">
+                <label class="inline"><input type="checkbox" id="no-refund" name="no-refund" data-rule="agree"> I understand the Merchant gives no refunds</label>
+                <span class="error" aria-live="polite"></span>
+            </div>
+
+            <p class="total-line">Total: <strong id="total"></strong></p>
+
+            <button type="submit" class="biome-search-btn">Buy</button>
+            <p class="form-result" role="status"></p>
+        </form>
+
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+        <script src="script.js"></script>
+    </body>
+</html>

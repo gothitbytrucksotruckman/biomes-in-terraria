@@ -151,3 +151,120 @@ p { font-size: 1.05rem; }
     h1 { font-size: 2.2rem; }
     .biome-table, .biome-table tbody, .biome-table tr, .biome-table td { display: block; width: 100%; }
 }
+/* ---------- Project 2: navigation and forms ---------- */
+.site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.site-nav a, .form-links a, .link-btn {
+    color: var(--accent);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.site-nav a:hover, .form-links a:hover, .link-btn:hover { text-decoration: underline; }
+
+#user-status { color: var(--muted); }
+#user-status a { margin-left: .8rem; }
+
+.wiki-form {
+    max-width: 560px;
+    margin: 0 auto;
+    padding: 1.75rem;
+    background: var(--panel);
+    border: 1px solid #2c3550;
+}
+
+.field { margin: 0 0 1.2rem; }
+fieldset.field { border: 0; padding: 0; min-width: 0; }
+
+.field > label, .field legend {
+    display: block;
+    margin-bottom: .35rem;
+    padding: 0;
+    font-weight: bold;
+}
+
+.field > label.inline, .field label.inline {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    font-weight: normal;
+}
+
+.wiki-form input:not([type=radio]):not([type=checkbox]), .wiki-form select, .wiki-form textarea {
+    width: 100%;
+    padding: .65rem .8rem;
+    font: inherit;
+    color: var(--text);
+    background: var(--bg);
+    border: 1px solid #2c3550;
+    outline: none;
+}
+
+.wiki-form textarea { resize: vertical; }
+.wiki-form input[type=radio], .wiki-form input[type=checkbox] { accent-color: var(--accent); width: 1.1rem; height: 1.1rem; }
+
+.field.active input, .field.active select, .field.active textarea { border-color: #ffe38a; }
+.field.valid input:not([type=radio]):not([type=checkbox]), .field.valid select, .field.valid textarea { border-color: var(--accent); }
+.field.invalid input:not([type=radio]):not([type=checkbox]), .field.invalid select, .field.invalid textarea { border-color: #ff6b6b; }
+
+.hint { display: none; margin-top: .3rem; color: var(--muted); font-size: .9rem; }
+.error { display: block; color: #ff8a8a; font-size: .9rem; }
+.caps { display: block; color: #ffe38a; font-size: .9rem; }
+
+.counter { display: block; text-align: right; color: var(--muted); font-size: .85rem; }
+.counter.near-limit { color: #ffe38a; }
+
+.pw-wrap, .qty-wrap { display: flex; }
+.pw-wrap input { flex: 1; }
+
+.toggle-pw, .qty-btn {
+    padding: 0 1rem;
+    font: inherit;
+    color: var(--text);
+    background: var(--panel-hi);
+    border: 1px solid #2c3550;
+    cursor: pointer;
+}
+
+.qty-wrap input { max-width: 5rem; text-align: center; }
+.qty-btn { font-size: 1.2rem; font-weight: bold; }
+
+.strength { height: 6px; margin-top: .4rem; background: var(--bg); }
+#strength-bar { width: 0; height: 100%; background: #ff6b6b; transition: width .2s, background .2s; }
+#strength-bar[data-score="3"] { background: #ffe38a; }
+#strength-bar[data-score="4"], #strength-bar[data-score="5"] { background: var(--accent); }
+.strength-text { display: block; color: var(--muted); font-size: .85rem; }
+
+.biome-preview { display: block; width: 100%; max-height: 160px; margin-top: .6rem; object-fit: cover; }
+
+.wallet-line, .total-line { display: flex; flex-wrap: wrap; gap: .6rem; align-items: baseline; }
+.total-line { font-size: 1.2rem; }
+.total-line strong { color: #ffe38a; }
+.total-line strong.too-much { color: #ff8a8a; }
+.link-btn { padding: 0; font: inherit; background: none; border: 0; cursor: pointer; }
+
+.wiki-form button[type=submit]:disabled { opacity: .5; cursor: default; }
+
+.form-result { display: none; margin: 1rem 0 0; padding: .75rem 1rem; }
+.form-result.ok { background: rgba(127, 214, 106, .12); border-left: 4px solid var(--accent); }
+.form-result.fail { background: rgba(255, 107, 107, .12); border-left: 4px solid #ff6b6b; }
+.form-links { color: var(--muted); font-size: .95rem; }
+
+.cursor-tip {
+    position: absolute;
+    z-index: 200;
+    max-width: 240px;
+    padding: .5rem .75rem;
+    font-size: .9rem;
+    color: var(--text);
+    background: var(--panel-hi);
+    border: 1px solid var(--accent);
+    pointer-events: none;
+}

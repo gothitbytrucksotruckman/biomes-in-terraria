@@ -14,6 +14,13 @@
             <img src="images/mk.png.png" alt="Mushoku Tensei">
         </a>
 
+        <nav class="site-nav">
+            <a href="main.html">Biomes</a>
+            <a href="shop.html">Shop</a>
+            <a href="form.html">Contact</a>
+            <span id="user-status"></span>
+        </nav>
+
         <h1 style="font-variant: small-caps;">Terraria Biomes</h1>
         <a class="hero" href="https://terraria.wiki.gg/wiki/Terraria_Wiki" title="Visit the Terraria Wiki">
             <img src="images/Terraria.jpe" alt="Terraria">
@@ -33,13 +40,13 @@
         <table class="biome-table">
             <tr>
                 <td>
-                    <a href="Forest biome.html" class="biome-card">
+                    <a href="Forest biome.html" class="biome-card" data-desc="Where every world begins: calm, grassy and full of trees.">
                         <img src="images/mini forest.jpe" alt="Forest Biome">
                         <span>Forest Biome</span>
                     </a>
                 </td>
                 <td>
-                    <a href="Underground biome.html" class="biome-card">
+                    <a href="Underground biome.html" class="biome-card" data-desc="Caves, ore and treasure chests below the surface.">
                         <img src="images/Underground.webp" alt="Underground">
                         <span>Underground</span>
                     </a>
@@ -48,13 +55,13 @@
 
             <tr>
                 <td>
-                    <a href="Desert biome.html" class="biome-card">
+                    <a href="Desert biome.html" class="biome-card" data-desc="Sand, cacti, Antlions and the Underground Desert.">
                         <img src="images/Desert.webp" alt="Desert Biome">
                         <span>Desert Biome</span>
                     </a>
                 </td>
                 <td>
-                    <a href="Corruption biome.html" class="biome-card">
+                    <a href="Corruption biome.html" class="biome-card" data-desc="A spreading evil biome full of deep chasms.">
                         <img src="images/The_Corruption.png" alt="Corruption Biome">
                         <span>Corruption Biome</span>
                     </a>
@@ -63,13 +70,13 @@
 
             <tr>
                 <td>
-                    <a href="Hallow biome.html" class="biome-card">
+                    <a href="Hallow biome.html" class="biome-card" data-desc="A bright Hardmode biome full of unicorns and pixies.">
                         <img src="images/The_Hallow.png" alt="Hallow">
                         <span>Hallow</span>
                     </a>
                 </td>
                 <td>
-                    <a href="Ocean biome.html" class="biome-card">
+                    <a href="Ocean biome.html" class="biome-card" data-desc="The edges of the world: sharks, jellyfish and great fishing.">
                         <img src="images/Ocean.png" alt="Ocean Biome">
                         <span>Ocean Biome</span>
                     </a>
@@ -78,13 +85,14 @@
 
             <tr>
                 <td>
-                    <a href="Jungle Biome.html" class="biome-card">
+                    <a href="Jungle Biome.html" class="biome-card" data-desc="A dangerous, overgrown biome hiding the Jungle Temple.">
                         <img src="images/Jungle.png" alt="Jungle Biome">
                         <span>Jungle Biome</span>
                     </a>
                 </td>
             </tr>
         </table>
+        <p id="no-biomes" hidden>No biomes match your search.</p>
 
         <p>Why we created this web:</p>
         <ol>
@@ -93,17 +101,9 @@
             <li>Assignment project...</li>
         </ol>
 
-        <a href="form.html" class="biome-search-btn feedback-link">Give Feedback</a>
+        <a href="form.html" class="biome-search-btn feedback-link">Contact Us</a>
 
-        <script>
-            document.getElementById('biome-form').addEventListener('submit', function (event) {
-                event.preventDefault();
-                var query = document.getElementById('biome-search').value.trim().toLowerCase();
-                var cards = document.querySelectorAll('.biome-card');
-                for (var i = 0; i < cards.length; i++) {
-                    cards[i].parentElement.hidden = cards[i].textContent.toLowerCase().indexOf(query) === -1;
-                }
-            });
-        </script>
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+        <script src="script.js"></script>
     </body>
 </html>
