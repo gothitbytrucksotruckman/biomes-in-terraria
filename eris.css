@@ -1,0 +1,213 @@
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 2.5rem 1rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: #1a1a1a;
+    background: url("images/wp.png") no-repeat center center fixed;
+    background-size: cover;
+}
+
+.wiki-wrapper {
+    max-width: 1020px;
+    margin: 0 auto;
+    background-color: rgba(253, 250, 243, 0.78);
+    backdrop-filter: blur(2px);
+    border: 1px solid rgba(201, 191, 174, 0.8);
+    padding: 2rem 2.5rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+}
+
+.top-nav {
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+}
+
+.top-nav a {
+    color: #9e2a2b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.top-nav a:hover {
+    text-decoration: underline;
+}
+
+.page-title {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2.3rem;
+    font-weight: normal;
+    margin: 0 0 1.2rem;
+    padding-bottom: 0.3rem;
+    border-bottom: 1px solid #b8ae9c;
+    color: #111111;
+}
+
+.wiki-body::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.infobox {
+    float: right;
+    width: 290px;
+    margin: 0 0 1.5rem 1.8rem;
+    border: 2px solid #b83b36;
+    border-collapse: collapse;
+    background-color: rgba(255, 255, 255, 0.85);
+    font-size: 0.88rem;
+}
+
+.infobox th,
+.infobox td {
+    padding: 0.45rem 0.65rem;
+    border-bottom: 1px solid #e2dacb;
+    vertical-align: top;
+    text-align: left;
+}
+
+.infobox th {
+    width: 38%;
+    color: #222222;
+}
+
+.infobox th.infobox-header {
+    background-color: #b83b36;
+    color: #ffffff;
+    font-size: 1.15rem;
+    padding: 0.55rem;
+    text-align: center;
+}
+
+.infobox td.infobox-image {
+    text-align: center;
+    padding: 1rem;
+    background-color: rgba(255, 255, 255, 0.6);
+}
+
+.infobox td.infobox-image img {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 360px;
+}
+
+.infobox tr.infobox-sub td {
+    width: 50%;
+    text-align: center;
+    padding: 0.45rem;
+    border-top: 1px solid #d8cfc0;
+    font-size: 0.8rem;
+}
+
+.infobox tr.infobox-sub td:first-child {
+    background-color: rgba(253, 250, 243, 0.85);
+}
+
+.infobox tr.infobox-sub td:last-child {
+    background-color: rgba(244, 208, 163, 0.85);
+}
+
+.infobox th.infobox-section {
+    background-color: #b83b36;
+    color: #ffffff;
+    padding: 0.4rem;
+    text-align: center;
+    font-size: 0.92rem;
+}
+
+.char-quote {
+    margin: 0.5rem 0 1.2rem 1rem;
+    padding-left: 1rem;
+    border-left: 3px solid #b83b36;
+    font-style: italic;
+    color: #222222;
+}
+
+.char-quote span {
+    display: block;
+    margin-top: 0.25rem;
+    font-size: 0.88rem;
+    color: #555555;
+}
+
+.toc {
+    display: table;
+    border: 1px solid #b8ae9c;
+    background-color: rgba(247, 242, 231, 0.8);
+    padding: 0.7rem 1.4rem;
+    margin: 1.2rem 0 1.5rem;
+    font-size: 0.9rem;
+}
+
+.toc-header {
+    font-weight: bold;
+    margin-bottom: 0.4rem;
+    text-align: center;
+}
+
+.toc ol {
+    margin: 0;
+    padding-left: 1.3rem;
+}
+
+.toc li {
+    margin: 0.25rem 0;
+}
+
+.toc a {
+    color: #0056b3;
+    text-decoration: none;
+}
+
+.toc a:hover {
+    text-decoration: underline;
+}
+
+h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.65rem;
+    font-weight: normal;
+    border-bottom: 1px solid #b8ae9c;
+    padding-bottom: 0.2rem;
+    margin-top: 1.8rem;
+    margin-bottom: 0.8rem;
+    color: #111111;
+    overflow: hidden;
+}
+
+p {
+    margin: 0 0 1rem;
+}
+
+ul {
+    margin: 0 0 1rem;
+    padding-left: 1.6rem;
+}
+
+ul li {
+    margin-bottom: 0.5rem;
+}
+
+.quotes-list li {
+    margin-bottom: 1.2rem;
+}
+
+@media (max-width: 720px) {
+    .wiki-wrapper {
+        padding: 1.2rem;
+    }
+    .infobox {
+        float: none;
+        width: 100%;
+        margin: 0 0 1.5rem 0;
+    }
+}

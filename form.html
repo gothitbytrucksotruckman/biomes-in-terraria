@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Terraria Biomes - Feedback</title>
+        <link rel="stylesheet" href="main.css">
+    </head>
+    <body>
+        <h1>Feedback</h1>
+        <p>Tell us what you think about this Terraria biomes page.</p>
+
+        <form action="#" method="post">
+            <p>
+                <label for="name">Name</label><br>
+                <input type="text" id="name" name="name" placeholder="Your name" required><br>
+                <small>Feedback: we use this only to address you in our reply.</small>
+            </p>
+
+            <p>
+                <label for="password">Password</label><br>
+                <input type="password" id="password" name="password" placeholder="At least 8 characters" minlength="8" required><br>
+                <small>Feedback: needed to verify your account, never shared.</small>
+            </p>
+
+            <p>
+                <label for="message">Feedback</label><br>
+                <textarea id="message" name="message" placeholder="What did you like or dislike?" required></textarea><br>
+                <small>Feedback: be specific, it helps us improve the page.</small>
+            </p>
+
+            <p>
+                <label>How did you find us?</label><br>
+                <input type="radio" id="source-search" name="source" value="search" required>
+                <label for="source-search">Search engine</label><br>
+                <input type="radio" id="source-friend" name="source" value="friend">
+                <label for="source-friend">Friend</label><br>
+                <input type="radio" id="source-social" name="source" value="social">
+                <label for="source-social">Social media</label><br>
+                <small>Feedback: pick the one that fits best.</small>
+            </p>
+
+            <p>
+                <label>Which biomes have you explored?</label><br>
+                <input type="checkbox" id="biome-forest" name="biomes" value="forest" checked>
+                <label for="biome-forest">Forest</label><br>
+                <input type="checkbox" id="biome-desert" name="biomes" value="desert">
+                <label for="biome-desert">Desert</label><br>
+                <input type="checkbox" id="biome-jungle" name="biomes" value="jungle">
+                <label for="biome-jungle">Jungle</label><br>
+                <input type="checkbox" id="biome-ocean" name="biomes" value="ocean">
+                <label for="biome-ocean">Ocean</label><br>
+                <input type="checkbox" id="biome-hallow" name="biomes" value="hallow">
+                <label for="biome-hallow">Hallow</label><br>
+                <small>Feedback: select all that apply.</small>
+            </p>
+
+            <p>
+                <label for="rating">Overall rating</label><br>
+                <select id="rating" name="rating" required>
+                    <option value="" disabled selected>Choose a rating</option>
+                    <option value="5">5 - Excellent</option>
+                    <option value="4">4 - Good</option>
+                    <option value="3">3 - Okay</option>
+                    <option value="2">2 - Bad</option>
+                    <option value="1">1 - Terrible</option>
+                </select><br>
+                <small>Feedback: your overall impression of the site.</small>
+            </p>
+
+            <p>
+                <button type="submit">Submit feedback</button>
+            </p>
+        </form>
+
+        <p><a href="main.html">Back to main page</a></p>
+    </body>
+</html>

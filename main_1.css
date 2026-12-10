@@ -1,0 +1,153 @@
+:root {
+    --bg: #10131a;
+    --panel: #1b2133;
+    --panel-hi: #232c45;
+    --accent: #7fd66a;
+    --text: #dfe6f2;
+    --muted: #9aa7bd;
+}
+
+* { box-sizing: border-box; }
+
+[hidden] { display: none !important; }
+
+body {
+    margin: 0;
+    padding: 2.5rem clamp(1.25rem, 5vw, 5rem) 4rem;
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+    line-height: 1.7;
+    color: var(--text);
+    background: radial-gradient(circle at top, #1d2436, var(--bg) 65%) fixed;
+}
+
+h1 {
+    font-size: 3rem;
+    text-align: center;
+    letter-spacing: 2px;
+    color: #ffe38a;
+    margin: 0 0 1.5rem;
+}
+
+h2 {
+    font-size: 2rem;
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: .4rem;
+}
+
+hr { display: none; }
+
+p { font-size: 1.05rem; }
+
+.hero {
+    display: block;
+    margin: 0 auto 2rem;
+    max-width: 900px;
+    overflow: hidden;
+}
+
+.hero img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.biome-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .6rem;
+    margin: 1rem 0 1.5rem;
+}
+
+.biome-search {
+    flex: 1 1 240px;
+    max-width: 420px;
+    padding: .75rem 1rem;
+    font-size: 1rem;
+    color: var(--text);
+    background: var(--panel);
+    border: 1px solid #2c3550;
+    outline: none;
+}
+
+.biome-search::placeholder { color: var(--muted); }
+
+.biome-search:focus {
+    border-color: var(--accent);
+}
+
+.biome-search-btn {
+    padding: .75rem 1.4rem;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #10131a;
+    background: var(--accent);
+    border: 1px solid var(--accent);
+    cursor: pointer;
+}
+
+.biome-table tr:not(:has(td:not([hidden]))) { display: none; }
+
+.biome-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: .8rem;
+}
+
+.biome-table td {
+    width: 50%;
+    padding: 0;
+    vertical-align: top;
+}
+
+.biome-card {
+    display: block;
+    text-decoration: none;
+    color: var(--text);
+    background: var(--panel);
+    border: 1px solid #2c3550;
+    overflow: hidden;
+}
+
+.biome-card img {
+    display: block;
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.biome-card span {
+    display: block;
+    padding: .8rem 1rem;
+    font-weight: bold;
+    letter-spacing: .5px;
+    text-align: center;
+    background: var(--panel-hi);
+}
+
+.secret-wiki {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    width: 40px;
+    height: 40px;
+    opacity: 0.25;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    z-index: 100;
+}
+
+.secret-wiki:hover {
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+.secret-wiki img {
+    width: 300%;
+    height: 300%;
+    object-fit: contain;
+    border-radius: 6px;
+}
+
+@media (max-width: 620px) {
+    h1 { font-size: 2.2rem; }
+    .biome-table, .biome-table tbody, .biome-table tr, .biome-table td { display: block; width: 100%; }
+}

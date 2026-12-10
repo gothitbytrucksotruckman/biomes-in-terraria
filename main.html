@@ -6,9 +6,14 @@
         <style>
             ol { padding-left: 1.5rem; }
             ol li::marker { color: var(--accent, currentColor); }
+            a.feedback-link { display: inline-block; text-decoration: none; margin-top: 1rem; }
         </style>
     </head>
     <body>
+        <a href="eris.html" class="secret-wiki" title="???">
+            <img src="images/mk.png.png" alt="Mushoku Tensei">
+        </a>
+
         <h1 style="font-variant: small-caps;">Terraria Biomes</h1>
         <a class="hero" href="https://terraria.wiki.gg/wiki/Terraria_Wiki" title="Visit the Terraria Wiki">
             <img src="images/Terraria.jpe" alt="Terraria">
@@ -73,12 +78,6 @@
 
             <tr>
                 <td>
-                    <a href="snow.html" class="biome-card">
-                        <img src="images/Snow_Biome.webp" alt="Snow">
-                        <span>Snow</span>
-                    </a>
-                </td>
-                <td>
                     <a href="Jungle Biome.html" class="biome-card">
                         <img src="images/Jungle.png" alt="Jungle Biome">
                         <span>Jungle Biome</span>
@@ -93,6 +92,8 @@
             <li>You will love Terraria.</li>
             <li>Assignment project...</li>
         </ol>
+
+        <a href="form.html" class="biome-search-btn feedback-link">Give Feedback</a>
 
         <script>
             document.getElementById('biome-form').addEventListener('submit', function (event) {
